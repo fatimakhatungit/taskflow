@@ -19,7 +19,7 @@ app.get("/", (_req: Request, res: Response) => {
 	res.status(200).json({
 		success: true,
 		message: "This is root route",
-		author: "PH",
+		author: "Fatima",
 	})
 })
 
